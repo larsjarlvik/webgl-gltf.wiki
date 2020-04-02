@@ -11,4 +11,4 @@ gl.bindTexture(gl.TEXTURE_2D, material.baseColorTexture);
 gl.uniform1i(uniform, 0);
 ```
 
-See [Material](https://github.com/larsjarlvik/webgl-gltf/wiki/Model-structure#material) in model structure for more information.
+See [Material](https://github.com/larsjarlvik/webgl-gltf/wiki/Model-structure#material) in model structure for available materials.
