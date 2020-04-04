@@ -7,4 +7,4 @@ For overall structure see the [model structure](https://github.com/larsjarlvik/w
 ## Topics
 * [Materials](https://github.com/larsjarlvik/webgl-gltf/wiki/Materials)
 * [Animations](https://github.com/larsjarlvik/webgl-gltf/wiki/The-Animator)
-* [Cleanup](hhttps://github.com/larsjarlvik/webgl-gltf/wiki/Cleanup)
+* [Cleanup](https://github.com/larsjarlvik/webgl-gltf/wiki/Cleanup)
