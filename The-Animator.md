@@ -17,6 +17,7 @@ const animationTransforms = gltf.getAnimationTransforms(model, animation, blendT
 ```
 
 ## Applying animations
+Applies the animation to the skin and sets the uniforms in your shader.
 ```
 gltf.applyToSkin(model, animationTransforms).forEach((anim, i) => {
     gl.uniformMatrix4fv(uniforms.jointTransform[i], false, anim);
