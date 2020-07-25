@@ -11,13 +11,9 @@ const animation = gltf.getActiveAnimations(model);
 ```
 
 ## Blending animations
-Blends two animations, blendTime is how long the blend should take.
+Blends last two animations over a specified time (blendTime).
 ```
-const animationTransforms = gltf.getAnimationTransforms(model,
-    animation.current, animation.currentDuration,
-    animation.previous, animation.previousDuration,
-    blendTime
-);
+const animationTransforms = gltf.getAnimationTransforms(model, animation, blendTime);
 ```
 
 ## Applying animations
