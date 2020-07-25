@@ -22,8 +22,8 @@ const animationTransforms = gltf.getAnimationTransforms(model,
 
 ## Applying animations
 ```
-animationTransforms.forEach((anim, i) => { 
-    gl.uniformMatrix4fv(jointTransform[i], false, anim); 
+gltf.applyToSkin(model, animationTransforms).forEach((anim, i) => {
+    gl.uniformMatrix4fv(uniforms.jointTransform[i], false, anim);
 });
 ```
 
